@@ -11,3 +11,5 @@
 @media print{.sidebar,.topbar,.toolbar,.lesson-aside,button,.footer{display:none!important}.shell,.lesson-layout{display:block}.main{padding:0}.card,.question{break-inside:avoid}body{background:white}}
 
 .close-menu{display:none}.toc-link{display:block;border:0;background:transparent;color:var(--green);padding:0;font-size:12px;font-weight:400;text-align:left;margin:12px 0}@media(max-width:800px){.close-menu{display:block;align-self:flex-end;color:#fff;background:#29484c;border-color:#456063;padding:6px 12px}}
+
+.lesson mark{background:#f4df83;color:inherit;border-radius:2px;cursor:pointer}.annotation-popover{display:block;background:#fffefa;border:1px solid #bbc9ba;border-radius:10px;padding:14px;margin:10px 0;box-shadow:0 8px 24px #19343a22;font:13px Lab,"Segoe UI",sans-serif}.annotation-popover label{display:block;font-weight:600}.annotation-popover textarea{display:block;width:100%;min-height:90px;margin:8px 0;padding:9px;border:1px solid #bbc9ba;border-radius:6px;font:inherit}.annotation-popover button{font-size:12px;padding:7px 12px}
