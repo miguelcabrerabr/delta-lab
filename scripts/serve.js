@@ -68,8 +68,8 @@ function createServer(filename) {
     try {
       const { username, password } = (await json(req)) || {};
       if (typeof username !== 'string' || !/^[a-z0-9_.-]{3,32}$/i.test(username) ||
-          typeof password !== 'string' || password.length < 12 || password.length > 128) {
-        throw error(400, 'Use um nome com 3 a 32 letras ASCII, números ou ._- e senha com 12 a 128 caracteres.');
+          typeof password !== 'string' || password.length < 5 || password.length > 128) {
+        throw error(400, 'Use um nome com 3 a 32 letras ASCII, números ou ._- e senha com 5 a 128 caracteres.');
       }
       const name = username.toLowerCase();
       const user = db.prepare('SELECT * FROM users WHERE username = ?').get(name);

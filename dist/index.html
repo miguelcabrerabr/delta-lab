@@ -700,7 +700,7 @@ function loginScreen(message = '') {
     <p>Use sua conta para recuperar o progresso salvo neste servidor.</p>
     <form id="account-form">
       <label class="field"><span>Usuário</span><input name="username" autocomplete="username" required minlength="3" maxlength="32" pattern="[a-zA-Z0-9_.\\-]+"></label>
-      <label class="field"><span>Senha</span><input name="password" type="password" autocomplete="current-password" required minlength="12" maxlength="128"><small>Use pelo menos 12 caracteres.</small></label>
+      <label class="field"><span>Senha</span><input name="password" type="password" autocomplete="current-password" required minlength="5" maxlength="128"><small>Use pelo menos 5 caracteres.</small></label>
       <div class="toolbar"><button class="primary" name="action" value="login">Entrar</button><button name="action" value="register">Criar conta</button></div>
     </form><p id="login-status" role="alert"></p></section></main>`;
   const status = document.getElementById('login-status');

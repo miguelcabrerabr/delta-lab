@@ -30,9 +30,10 @@ test('SQLite sessions, user isolation, progress conflicts and restart', async ()
     const data = await response.json();
     return { status: response.status, data, cookie: response.headers.get('set-cookie')?.split(';')[0] };
   }
-  const alice = { username: 'alice', password: 'test-only-password' };
+  const alice = { username: 'alice', password: 'abc12' };
   try {
     await start();
+    assert.equal((await api('register', 'POST', { ...alice, password: 'abc1' })).status, 400);
     assert.equal((await api('progress')).status, 401);
     assert.equal((await api('register', 'POST', alice, null, 'https://example.com')).status, 403);
     const a = await api('register', 'POST', alice);
